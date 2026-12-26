@@ -22,4 +22,8 @@ preferred-citation:
   conference:
     name: "The Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS 2026)"
   year: 2026
+  identifiers:
+    - type: doi
+      value: "10.48550/arXiv.2611.30151"
+      description: "arXiv preprint"
   url: "https://arxiv.org/abs/2611.30151"

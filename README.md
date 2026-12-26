@@ -11,7 +11,7 @@
 This is the official code of the NeurIPS 2026 paper
 **"Revisiting Continual Learning in Language Models: A Three-Interface Diagnosis of Stability and Plasticity"**.
 The paper is available on arXiv:
-[arXiv:2611.30151](https://arxiv.org/abs/2611.30151).
+[arXiv:2611.30151](https://arxiv.org/abs/2611.30151) (DOI: [10.48550/arXiv.2611.30151](https://doi.org/10.48550/arXiv.2611.30151)).
 
 ## Abstract
 
@@ -275,7 +275,8 @@ python tests/test_posthoc_jlt.py   # CPU check of post-hoc JLT (head updated, ba
   title     = {Revisiting Continual Learning in Language Models: A Three-Interface Diagnosis of Stability and Plasticity},
   author    = {Kim, Keuntae and Lee, Beomseok and Kim, Hyunwoo and Choi, Yong Suk},
   booktitle = {Advances in Neural Information Processing Systems},
-  year      = {2026}
+  year      = {2026},
+  url       = {https://arxiv.org/abs/2611.30151}
 }
 ```
 
